@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/jdolan/Objectively.git
-        tag: v2.4.1
-        commit: 54d510ae75b7220a6d3210485a986fc9bb40ffda
+        tag: v2.5.0
+        commit: 60645dce71607ce34737a046e77e3bf4055f6f93
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -48,8 +48,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/jdolan/ObjectivelyGPU.git
-        tag: v2.2.10
-        commit: 5ff28bd03e3785a615a0077f0df8d95021042c97
+        tag: v2.2.12
+        commit: 09d4e15da364644752607ac698c07ab487abfed7
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -61,8 +61,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/jdolan/ObjectivelyMVC.git
-        tag: v2.7.0
-        commit: be71e2a9d4648900d54933f9f5d77fc50d096336
+        tag: v2.7.2
+        commit: c2b46a4d9bebd5b1a79c27800898d4c264b7a700
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -94,8 +94,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/jdolan/quetoo.git
-        tag: v1.0.148
-        commit: 07b24ca9e096a703fc8c47e215484e99460d4297
+        tag: v1.0.150
+        commit: 520649aa52aaaa4689084704c6c0491771b25e0e
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
